@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "huashu-design",
+  "version": "3.5.0",
+  "canonicalId": "npm:huashu-design@3.5.0",
+  "originRepo": "alchaincyf/huashu-design",
+  "sourceDigest": "sha256:ce10b9fe43ff42f5fc211182a2290c300a1d1a4050a3ea514afc6fd15531d796",
+  "candidateDigest": "sha256:f07ee56daacdc8e59e7d381af674b12e32f28847e6017d11f50c79d609d9c490",
+  "updatedAt": "2026-12-16T13:31:33.209Z"
+}
