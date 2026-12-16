@@ -1,0 +1,53 @@
+{
+  "name": "huashu-design",
+  "version": "3.5.0",
+  "description": "花叔Design：用 HTML 做高保真原型、幻灯片、动画、信息图与 App Store 宣传图，附带 design_lint、polish、offline、导出 PDF/可编辑 PPTX 等脚本与各类模块手册。",
+  "type": "module",
+  "exports": "./index.mjs",
+  "license": "MIT",
+  "author": "花叔",
+  "homepage": "https://github.com/alchaincyf/huashu-design",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alchaincyf/huashu-design.git"
+  },
+  "keywords": [
+    "agh-plugin",
+    "skill",
+    "design",
+    "html",
+    "deck",
+    "prototype",
+    "agent-skill"
+  ],
+  "files": [
+    "index.mjs",
+    "SKILL.md",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE",
+    "references",
+    "scripts",
+    "assets",
+    "demos",
+    "test-prompts.json"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "id": "ext:huashu-design/main",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "skills"
+        ]
+      }
+    ],
+    "provides": [
+      "skills"
+    ]
+  }
+}
